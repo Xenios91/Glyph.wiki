@@ -16,6 +16,6 @@
 4. A task name will then be required for predictions. A task name is simply a reference to the predictions made so they can be looked up once completed.
 5. A model will be required to be selected, in the "Select Model" drop down, a user will need to select the previously generated model to use for predictions to be made against.
 6. Within the "Select ML Class Type" drop down, a user currently will just leave it "Multi Class", as this is the only type currently supported.
-
+7. Finally, a user can select "Select your file" to select a binary shared object or executable to be uploaded. Note - Depending on the binary size, this may take a while. A status is available on the "View Predictions" page within the navbar.
 
 ### Evaluating the prediction vs the model
