@@ -1,6 +1,6 @@
 Welcome to the Glyph wiki!
 
-About Glyph
+[About Glyph](https://github.com/Xenios91/Glyph/wiki/About-Glyph)
 
 FAQ
 
