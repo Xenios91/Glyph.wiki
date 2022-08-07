@@ -18,6 +18,10 @@ Note - LLVM IR is currently being investigated to overcome this issue.
 
 Most of Glyphs issues currently stem from Ghidra’s results, and while we find Ghidra to be a great tool, it’s not without issue when it comes to both identifying functions and performing decompilation. Ghidra at times may fail to decompile code properly, resulting in either partially decompiled functions, improper values identified such as incorrect return types (as discussed previously), incorrect parameters, or functions not decompiling at all. When some of these issues occur, decompilation will leave an error message stating the issue, which will be then utilized by Glyph for its machine learning model. Due to this error message being sometimes placed in a functions token list along with C code and being utilized for identifying functions, it results in inaccuracies occurring. Feature engineering for generating machine learning models does take a lot of these issues into account, however nothing is perfect.
 
+## How to report an issue or contribute?
+
+Just use the issues page on the repo to create a new issue. If you made changes then just create a merge request.
+
 ## Contact me
 
 I found be found @Xenios91 on twitter.
