@@ -1,7 +1,7 @@
-### How to use Glyph
+## How to use Glyph
 
-## Creating a model
+### Creating a model
 
-## Creating a prediction
+### Creating a prediction
 
-## Evaluating the prediction vs the model
+### Evaluating the prediction vs the model
