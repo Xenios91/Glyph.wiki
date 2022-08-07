@@ -25,3 +25,9 @@
 3. The user then will be taken to a page showing all available detected functions and their associated entry point address.
 4. A user can then select a function to view and will be taken to a page showing the associated decompiled C code the function contains.
 5. If the user wishes to delete a model, they can simply scroll to the bottom of the page and select "Delete" in which the model and associated predictions will be removed from Glyph.
+
+### Evaluating predictions
+
+1. Within the navbar a user can select "View Predictions" and will be presented with a page showing available predictions they can view within a table. This table contains two columns, one is the predicted function name (The name of the function from the model it was predicted to be) and another column containing the model that was utilized to generate these predictions.
+2. Upon selecting a prediction, the user will be presented with a table showing two columns the predicted function name (The name of the function from the model it was predicted to be) and the entry point within that binary where that function resides.
+2. Upon selecting a 
