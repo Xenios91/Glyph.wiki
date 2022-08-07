@@ -2,7 +2,7 @@
 
 ## How did Glyph come about?
 
-Its simple, I needed a project for my Masters in CS thesis and I wanted to incorporate some issues I had come across when performing vulnerability researcher tasks.
+It's simple, I needed a project for my Masters in CS thesis and I wanted to incorporate some issues I had come across when performing vulnerability researcher tasks.
 
 ## Why not use assembly?
 
