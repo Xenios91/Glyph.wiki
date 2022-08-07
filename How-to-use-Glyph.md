@@ -18,4 +18,10 @@
 6. Within the "Select ML Class Type" drop down, a user currently will just leave it "Multi Class", as this is the only type currently supported.
 7. Finally, a user can select "Select your file" to select a binary shared object or executable to be uploaded. Note - Depending on the binary size, this may take a while. A status is available on the "View Predictions" page within the navbar.
 
-### Evaluating the prediction vs the model
+### Evaluating the generated models functions
+
+1. Within the navbar a user can select "View Models" and will be presented with a page showing the models generated/being generated and their current status.
+2. If the model generation task is complete, the user can then select the model name they wish to view.
+3. The user then will be taken to a page showing all available detected functions and their associated entry point address.
+4. A user can then select a function to view and will be taken to a page showing the associated decompiled C code the function contains.
+5. If the user wishes to delete a model, they can simply scroll to the bottom of the page and select "Delete" in which the model and associated predictions will be removed from Glyph.
