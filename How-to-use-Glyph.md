@@ -1,5 +1,15 @@
 ## How to use Glyph
 
+### Installing
+There are just a few steps required to get Glyph ready:
+1. Install Ghidra v10+
+2. Install the Glyph Ghidra Script found at the followng URL https://github.com/Xenios91/Glyph-Ghidra
+3. Start Glyph via Flask (more information on Flask is available at https://flask.palletsprojects.com/en/2.2.x/quickstart/)
+
+### Confirming Installation
+1. The Glyph web interface should be available at http://localhost:5000
+2. In Ghidra, "ClangTokenGenerator" should be available as a script.
+
 ### Creating a model
 
 1. On the home page to start a user should select "Click here to start" or the user can select the navbar link at the top called "Upload".
