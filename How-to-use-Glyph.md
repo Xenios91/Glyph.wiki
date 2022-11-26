@@ -2,7 +2,7 @@
 
 ### Installing
 There are just a few steps required to get Glyph ready:
-1. Install Ghidra v10+
+1. Install Ghidra v10+ https://ghidra-sre.org/
 2. Install the Glyph Ghidra Script found at the followng URL https://github.com/Xenios91/Glyph-Ghidra
 3. Start Glyph via Flask (more information on Flask is available at https://flask.palletsprojects.com/en/2.2.x/quickstart/)
 
